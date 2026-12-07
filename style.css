@@ -1,0 +1,44 @@
+/*
+Theme Name: Marigold Press
+Author: Akshay Kungiri
+Author URI: https://akshaykungiri.me
+Description: An editorial block theme with a warm paper page, serif headlines, and a single reading column.
+Requires at least: 6.7
+Tested up to: 7.1
+Requires PHP: 7.4
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: marigold-press
+Tags: one-column, blog, news, custom-colors, custom-logo, custom-menu, editor-style, featured-images, full-site-editing, block-patterns, threaded-comments, translation-ready, wide-blocks
+*/
+
+/*
+ * Keyboard focus is visible on links, navigation, and form controls.
+ * Block themes add the skip link on the header template part.
+ */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+.wp-block-navigation a:focus-visible,
+.wp-block-navigation .wp-block-navigation-item__content:focus-visible {
+	outline: 2px solid var(--wp--preset--color--marigold, #b86a1a);
+	outline-offset: 3px;
+}
+
+.wp-block-site-title a {
+	text-decoration: none;
+}
+
+.wp-block-post-title a {
+	text-decoration: none;
+}
+
+.wp-block-post-title a:hover,
+.wp-block-site-title a:hover {
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.18em;
+}
